@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZ-900 Practice Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>AZ-900 Practice Exam</h1>
+            <p>Test your knowledge with 100 questions covering Azure Fundamentals</p>
+            <button id="start-btn" class="btn-primary">Start Exam</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <div class="question-info">
+                <span id="question-number">Question 1 of 100</span>
+                <span id="topic-label" class="topic-badge"></span>
+            </div>
+            <div id="question-container">
+                <h2 id="question-text"></h2>
+                <div id="answers-container"></div>
+            </div>
+            <div class="navigation-buttons">
+                <div class="nav-left">
+                    <button id="prev-btn" class="btn-secondary" disabled>Previous</button>
+                    <button id="next-btn" class="btn-primary">Next</button>
+                </div>
+                <button id="end-exam-btn" class="btn-warning">End Exam</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <h1>Exam Results</h1>
+            <div class="score-summary">
+                <div class="score-circle">
+                    <span id="score-percentage"></span>
+                </div>
+                <p id="score-text"></p>
+            </div>
+
+            <div class="topic-breakdown">
+                <h2>Performance by Topic</h2>
+                <div id="topic-stats"></div>
+            </div>
+
+            <div class="mistakes-section">
+                <h2>Review Your Mistakes</h2>
+                <div id="mistakes-list"></div>
+            </div>
+
+            <button id="restart-btn" class="btn-primary">Restart Exam</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
